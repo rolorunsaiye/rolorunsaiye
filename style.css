@@ -1,0 +1,26 @@
+body {
+	background-color: aquamarine;
+}
+
+h1 {
+	color: White;
+	font-size: 13pt;
+	text-align: center;
+	background-color: teal;
+}
+
+ul {
+	list-style-image: url(images/wheatley.png);
+}
+
+ol {
+	list-style-type: upper-roman;
+}
+
+ol ol {
+	list-style-type: lower-roman;
+}
+
+li {
+	font-size: 10pt;
+}
